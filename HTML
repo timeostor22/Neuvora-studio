@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuvora Studio — Le laboratoire créatif du futur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Sora:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+<div class="grain"></div>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <a href="#intro" class="nav-logo">
+    <span class="nav-core"></span>
+    NEUVORA
+  </a>
+  <div class="nav-links">
+    <a href="#write">Write</a>
+    <a href="#design">Design</a>
+    <a href="#translate">Translate</a>
+  </div>
+</nav>
+
+<!-- ÉCRAN 0 — INTRO -->
+<section id="intro" class="screen intro">
+  <div class="core-wrap">
+    <div class="core-rings">
+      <span class="ring r1"></span>
+      <span class="ring r2"></span>
+      <span class="ring r3"></span>
+    </div>
+    <div class="core-orb"></div>
+  </div>
+
+  <p class="eyebrow">— Studio créatif augmenté par l'IA —</p>
+  <h1 class="title-giant">NEUVORA <span>STUDIO</span></h1>
+  <p class="subtitle">Bienvenue dans Neuvora Studio.<br>L'intelligence artificielle au service de votre créativité.</p>
+
+  <a href="#studio" class="btn-enter">
+    <span>Entrer dans le Studio</span>
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <div class="scroll-hint">défiler</div>
+</section>
+
+<!-- ÉCRAN 1 — STUDIO PRINCIPAL -->
+<section id="studio" class="screen studio">
+  <div class="studio-bg-lines"></div>
+
+  <div class="guide">
+    <div class="guide-core"></div>
+    <p class="guide-label">IA NEUVORA</p>
+    <h2 class="guide-line" id="guideLine"></h2>
+  </div>
+
+  <div class="portals">
+
+    <a href="#write" class="portal-card portal-write">
+      <div class="portal-icon">📝</div>
+      <p class="portal-eyebrow">Portail 01</p>
+      <h3>Neuvora Write</h3>
+      <p class="portal-desc">L'Atelier des Mots</p>
+      <span class="portal-arrow">Entrer →</span>
+    </a>
+
+    <a href="#design" class="portal-card portal-design">
+      <div class="portal-icon">🎨</div>
+      <p class="portal-eyebrow">Portail 02</p>
+      <h3>Neuvora Design</h3>
+      <p class="portal-desc">Le Laboratoire Créatif</p>
+      <span class="portal-arrow">Entrer →</span>
+    </a>
+
+    <a href="#translate" class="portal-card portal-translate">
+      <div class="portal-icon">🌍</div>
+      <p class="portal-eyebrow">Portail 03</p>
+      <h3>Neuvora Translate</h3>
+      <p class="portal-desc">Le Centre Linguistique</p>
+      <span class="portal-arrow">Entrer →</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- PORTAIL 1 — WRITE -->
+<section id="write" class="screen portal-room room-write">
+  <div class="room-visual">
+    <div class="floating-lines">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="room-content">
+    <p class="eyebrow eyebrow-write">Neuvora Write — L'Atelier des Mots</p>
+    <h2 class="room-title">On donne du poids<br>à vos mots.</h2>
+    <p class="room-text">Des textes professionnels pensés pour convaincre, écrits avec la précision de l'IA et le regard d'un studio créatif.</p>
+
+    <ul class="service-list">
+      <li><span class="num">01</span> CV professionnels</li>
+      <li><span class="num">02</span> Lettres de motivation</li>
+      <li><span class="num">03</span> Publications réseaux sociaux</li>
+      <li><span class="num">04</span> Textes professionnels</li>
+    </ul>
+
+    <button class="btn-portal btn-write" data-msg="Un membre de l'atelier des mots va préparer votre projet.">Créer mon projet</button>
+  </div>
+</section>
+
+<!-- PORTAIL 2 — DESIGN -->
+<section id="design" class="screen portal-room room-design">
+  <div class="room-content">
+    <p class="eyebrow eyebrow-design">Neuvora Design — Le Laboratoire Créatif</p>
+    <h2 class="room-title">Une idée entre.<br>Une identité sort.</h2>
+    <p class="room-text">Nos systèmes assemblent formes, couleurs et typographies pour construire une identité visuelle qui vous ressemble.</p>
+
+    <ul class="service-list">
+      <li><span class="num">01</span> Logos</li>
+      <li><span class="num">02</span> Flyers</li>
+      <li><span class="num">03</span> Cartes de visite</li>
+      <li><span class="num">04</span> Affiches publicitaires</li>
+    </ul>
+
+    <button class="btn-portal btn-design" data-msg="Le laboratoire créatif commence à assembler votre identité.">Transformer mon idée</button>
+  </div>
+  <div class="room-visual">
+    <div class="logo-builder">
+      <span class="lb-piece p1"></span>
+      <span class="lb-piece p2"></span>
+      <span class="lb-piece p3"></span>
+      <span class="lb-piece p4"></span>
+    </div>
+  </div>
+</section>
+
+<!-- PORTAIL 3 — TRANSLATE -->
+<section id="translate" class="screen portal-room room-translate">
+  <div class="room-visual">
+    <div class="globe">
+      <div class="globe-sphere"></div>
+      <div class="globe-ring gr1"></div>
+      <div class="globe-ring gr2"></div>
+    </div>
+  </div>
+  <div class="room-content">
+    <p class="eyebrow eyebrow-translate">Neuvora Translate — Le Centre Linguistique</p>
+    <h2 class="room-title">Un mot voyage.<br>Le sens reste intact.</h2>
+    <p class="room-text">Vos textes traversent les langues sans perdre leur ton, leur nuance ni leur intention.</p>
+
+    <div class="translate-demo">
+      <div class="td-in">FR&nbsp;·&nbsp;<span id="tdSource">Bienvenue chez Neuvora</span></div>
+      <div class="td-arrow">⇄</div>
+      <div class="td-out"><span id="tdLang">EN</span>&nbsp;·&nbsp;<span id="tdTarget">Welcome to Neuvora</span></div>
+    </div>
+
+    <ul class="service-list">
+      <li><span class="num">01</span> Traduction</li>
+      <li><span class="num">02</span> Correction</li>
+      <li><span class="num">03</span> Reformulation</li>
+    </ul>
+
+    <button class="btn-portal btn-translate" data-msg="Le centre linguistique prépare votre traduction.">Lancer une traduction</button>
+  </div>
+</section>
+
+<!-- CTA FINAL / FOOTER -->
+<footer class="footer">
+  <div class="core-wrap core-small">
+    <div class="core-orb"></div>
+  </div>
+  <h2 class="footer-title">Prêt à entrer dans le Studio ?</h2>
+  <p class="footer-text">Neuvora Studio — un laboratoire créatif où l'intelligence artificielle transforme vos idées en contenus professionnels.
+
+Je m'appelle Timéo Stor, j'ai 18 ans et je suis le fondateur de Neuvora Studio.
+Passionné par la technologie, l'intelligence artificielle et la création numérique, j'ai lancé ce projet avec une idée simple : rendre les services numériques plus accessibles et aider chacun à concrétiser ses projets.
+Mon ambition est de créer des solutions modernes qui facilitent la vie des particuliers, des étudiants, des entrepreneurs et des entreprises. Que ce soit pour la rédaction de documents professionnels, la création graphique ou la traduction, Neuvora Studio met la technologie au service de vos idées.
+Chaque projet commence par une idée. Ma mission est de vous aider à la transformer en réalité.</p>
+  <a href="#intro" class="btn-enter">Retour au Noyau</a>
+  <p class="footer-copy">© <span id="year"></span> Neuvora Studio — Write · Design · Translate</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
